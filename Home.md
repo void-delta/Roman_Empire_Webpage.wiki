@@ -1,0 +1,3 @@
+Welcome to the Roman_Empire_Webpage wiki!
+This is my first project in HTML and CSS and I approach it with a learning mindset. It, therefore, becomes crucial that I experiment the most in this project. I will attempt to make it a classy webpage, but no promises.
+My first task is to set up the basis of the entire webpage. This means, determining the layout, background, and basic elements of the page. I chose a very oriental background image. 
